@@ -1,0 +1,16 @@
+{
+  "name": "goal-tracking-portal",
+  "version": "1.0.0",
+  "description": "In-House Goal Setting & Tracking Portal for employee performance management",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && node index.js",
+    "client": "cd client && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "db:init": "cd server && node db/init.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
